@@ -1,2 +1,1 @@
-# Jan-DataCleaningwithPython.github.io
-Data Cleaning with Python
+This project aims to clean a laptop specs dataset containing information about different laptops of different brands and makes. It contains different errors such as blank rows, symbols in certain columns and so on. The goal is to clean the dataset using Python and ensure it's structurally presentable and accurate.
